@@ -1,0 +1,17 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & checkpoints
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS clutter
+.DS_Store
+DS_Store
+Thumbs.db
+
+# Large dataset files (exceeds GitHub's 100MB limit)
+CNN/Project/mnist_*.csv
